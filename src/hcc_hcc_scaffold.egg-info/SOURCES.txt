@@ -1,0 +1,9 @@
+README.md
+pyproject.toml
+src/hcc/__init__.py
+src/hcc/memory_system.py
+src/hcc_hcc_scaffold.egg-info/PKG-INFO
+src/hcc_hcc_scaffold.egg-info/SOURCES.txt
+src/hcc_hcc_scaffold.egg-info/dependency_links.txt
+src/hcc_hcc_scaffold.egg-info/requires.txt
+src/hcc_hcc_scaffold.egg-info/top_level.txt
